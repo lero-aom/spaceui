@@ -23,7 +23,7 @@ native = ["dep:raw-window-handle"]
 screenshot = ["svg"]
 
 [dependencies]
-egui = { version = "0.37", features = ["default_fonts"] }
+egui = { version = "0.38", features = ["default_fonts"] }
 egui_commonmark = { version = "0.26", default-features = false, optional = true }
 pulldown-cmark = { version = "0.13", default-features = false, optional = true }
 # Logos and icons stay SVG and are rasterized at the display's pixel density.
